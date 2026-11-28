@@ -7,14 +7,14 @@ import java.util.Scanner;
 public class Read {
     public static void main(String[] args) {
         try {
-            File file = new File("hello.txt");
+            File file = new File("mitu.txt");
 
-            Scanner reader = new Scanner(file);
-            while (reader.hasNextLine()) {
-                String data = reader.nextLine();
+            Scanner sc = new Scanner(file);
+            while (sc.hasNextLine()) {
+                String data = sc.nextLine();
                 System.out.println(data);
             }
-            reader.close();
+            sc.close();
         } catch (FileNotFoundException e) {
             System.out.println("File not found.");
 
