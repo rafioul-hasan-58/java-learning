@@ -14,7 +14,7 @@ class BankAccount {
     // Deposit
     public void deposit(double amount) {
         if (amount > 0) {
-            balance += amount;
+            balance += amount; //balace=balance+amount;
         }
     }
 
@@ -32,8 +32,8 @@ public class Encapsulation {
     public static void main(String[] args) {
 
         BankAccount account = new BankAccount();
+        // account.deposit(500);
 
-    
         System.out.println("Current Balance: " + account.getBalance());
     }
 }

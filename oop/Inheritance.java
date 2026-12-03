@@ -1,15 +1,27 @@
 
 package oop;
 
-// Parent class
-class Animal {
+interface AnimalType {
+    void eat();
 
-    void eat() {
+    void sleep();
+
+    void sex();
+}
+
+// Parent class
+class Animal implements AnimalType {
+
+    public void eat() {
         System.out.println("Animal is eating");
     }
 
-    void sleep() {
+    public void sleep() {
         System.out.println("Animal is sleeping");
+    }
+
+    public void sex() {
+        System.out.println("Animal is f****");
     }
 }
 
